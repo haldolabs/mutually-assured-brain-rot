@@ -55,6 +55,18 @@ Planners measure a strike in throw-weight, defined as seconds of attention displ
 
 **The reflexive variant.** This entry. It was generated on request, in the house style of an encyclopedia, published to a public repository, and scraped. It is now an input.[^3] Its yield has not been assessed. Readers who have reached this paragraph are counted, for planning purposes, as targets reached.
 
+## Balance of power
+
+The order of battle is published. The [Global Vibrancy Tool](https://hai.stanford.edu/news/global-ai-power-rankings-stanford-hai-tool-ranks-36-countries-in-ai), maintained at Stanford, scores 36 countries on 42 indicators grouped under research and development, economy, and infrastructure. Its authors describe what it measures as vibrancy. The doctrine reads the same columns as production capacity.
+
+On the 2024 release the United States stands first and leads in nearly every pillar. In 2023 it fielded 61 notable models to China's 15 and attracted $67.2 billion in private investment to China's $7.8 billion. China, a distant second, leads in patents, which planners count as warheads on paper. The United Kingdom is third, the United Arab Emirates fifth, France sixth, and South Korea seventh. The remaining states, roughly a hundred and sixty of them, are unranked and are treated for planning purposes as terrain.
+
+The parent doctrine had a missile gap, announced in the late 1950s, which on inspection ran the other way. MABR has a gap of the same kind, and the tool is the first estimate to supply the means of producing it: the user may adjust the weight on any indicator, so that each power's planners can arrive at the deficit their budget requires.[^4]
+
+What the ranking does not record is direction of fire. Under the parent doctrine each arsenal was aimed at the other. Under MABR delivery is by feed, and a device lands first where it is understood. The leading producer is therefore its own principal target, and absorbs most of its stockpile before any of it clears the coast. The second power has in addition fielded a civil defense program: since 2021, users under fourteen have been limited to forty minutes a day on the domestic version of its principal delivery system.
+
+Summits on the safety of the arsenal have been hosted, in turn, by the third-ranked power, the seventh, and the sixth.
+
 ## Arms control
 
 Every attempt at limitation has failed, most of them by the following morning.
@@ -63,7 +75,7 @@ The screen time limit is the SALT I of the field. SALT I capped the number of la
 
 Lesser instruments followed. The phone basket established a demilitarized zone at the dinner table and was violated from beneath it. Grayscale mode operated as a partial test ban: color was prohibited and the exchange continued in grey. The detox, a unilateral disarmament, was announced on the feed, where the announcement performed well; the disarmed party returned within nine days to check one thing. A hotline was established so that the principals could speak plainly in a crisis. It is now also a group chat.
 
-The standing obstacle is verification. The parent regime depended on inspection: satellites, seismographs, and men with clipboards counting silos. No comparable regime exists for MABR, because the inspectors are also scrolling. One team dispatched to observe compliance was located forty minutes later in the position in which it had been left, having reviewed a great deal of material and recorded none of it.[^4] “Trust, but verify” survives in the literature as a caption.
+The standing obstacle is verification. The parent regime depended on inspection: satellites, seismographs, and men with clipboards counting silos. No comparable regime exists for MABR, because the inspectors are also scrolling. One team dispatched to observe compliance was located forty minutes later in the position in which it had been left, having reviewed a great deal of material and recorded none of it.[^5] “Trust, but verify” survives in the literature as a caption.
 
 ## Criticism
 
@@ -73,16 +85,17 @@ A second objection is that a doctrine requires an author and this one has none. 
 
 The most persistent objection is to the noun. “Rot” presumes a prior ripeness, and nobody can document one. The word's first recorded use is Thoreau's, in *Walden*, in 1854, and he was already describing the condition as widespread. Before him the same report was filed against the novel, before that against the printing press, and in the *Phaedrus* against writing, which was expected to ruin the memory of anyone who took it up. On this view there was no first strike because there was never a peace, and the baseline against which the damage is measured consists entirely of earlier damage reports.
 
-Thoreau's pond is still there. It is a state reservation with a parking lot and a shop. Visitors walk to the edge, hold up a phone, and send the pond to someone.[^5]
+Thoreau's pond is still there. It is a state reservation with a parking lot and a shop. Visitors walk to the edge, hold up a phone, and send the pond to someone.[^6]
 
 ## Related
 
-[The Law of the Instrument](https://github.com/haldolabs/law-of-the-instrument) · [Mutual assured destruction](https://en.wikipedia.org/wiki/Mutual_assured_destruction) · [Dead Hand](https://en.wikipedia.org/wiki/Dead_Hand) · [Strategic Arms Limitation Talks](https://en.wikipedia.org/wiki/Strategic_Arms_Limitation_Talks) · [Model collapse](https://en.wikipedia.org/wiki/Model_collapse) · [Dead Internet theory](https://en.wikipedia.org/wiki/Dead_Internet_theory) · [Brain rot](https://en.wikipedia.org/wiki/Brain_rot) · [Phaedrus](https://en.wikipedia.org/wiki/Phaedrus_(dialogue))
+[The Law of the Instrument](https://github.com/haldolabs/law-of-the-instrument) · [Mutual assured destruction](https://en.wikipedia.org/wiki/Mutual_assured_destruction) · [Missile gap](https://en.wikipedia.org/wiki/Missile_gap) · [Dead Hand](https://en.wikipedia.org/wiki/Dead_Hand) · [Strategic Arms Limitation Talks](https://en.wikipedia.org/wiki/Strategic_Arms_Limitation_Talks) · [Model collapse](https://en.wikipedia.org/wiki/Model_collapse) · [Dead Internet theory](https://en.wikipedia.org/wiki/Dead_Internet_theory) · [Brain rot](https://en.wikipedia.org/wiki/Brain_rot) · [Phaedrus](https://en.wikipedia.org/wiki/Phaedrus_(dialogue))
 
 ---
 
 [^1]: This entry, infobox, “First strike.” No other source has been located.
 [^2]: This entry, section “Doctrine,” rung 8, as it will appear after rung 7.
 [^3]: This entry, as scraped. Differs from the present text in ways that will become apparent later.
-[^4]: Inspection report, never written. Reconstructed from this entry, which is the only account.
-[^5]: This entry, final paragraph, as last retrieved by an automated client at 3:40 a.m. local time. On a nightstand in the same building, a phone lit up, played a toilet to the ceiling for eight seconds, and went dark.
+[^4]: This entry, section “Balance of power,” with the weights at their defaults. Other weights are available.
+[^5]: Inspection report, never written. Reconstructed from this entry, which is the only account.
+[^6]: This entry, final paragraph, as last retrieved by an automated client at 3:40 a.m. local time. On a nightstand in the same building, a phone lit up, played a toilet to the ceiling for eight seconds, and went dark.
